@@ -1,0 +1,15 @@
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.AssemblyInfo.cs
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.sourcelink.json
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\bin\Debug\net8.0\02Delegate.exe
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\bin\Debug\net8.0\02Delegate.deps.json
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\bin\Debug\net8.0\02Delegate.runtimeconfig.json
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\bin\Debug\net8.0\02Delegate.dll
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\bin\Debug\net8.0\02Delegate.pdb
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.dll
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\refint\02Delegate.dll
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.pdb
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\02Delegate.genruntimeconfig.cache
+C:\Users\Classtime.PC_6_213_4\Desktop\ofis\02Delegate\obj\Debug\net8.0\ref\02Delegate.dll

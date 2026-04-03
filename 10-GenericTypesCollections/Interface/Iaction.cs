@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace _10_GenericTypesCollections.Interface
+{
+    public interface Iaction<T> where T : class
+    {
+        void Create(T model);
+        List<T> GetAll();
+        T GetById(int id);
+        void Delete(int id);
+    }
+}
